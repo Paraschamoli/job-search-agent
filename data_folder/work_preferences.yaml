@@ -1,0 +1,36 @@
+positions:
+  - "Software Engineer"
+  - "Python Developer"
+  - "Data Scientist"
+
+locations:
+  - "Bangalore"
+  - "Remote"
+  - "Hybrid"
+
+remote: true
+onsite: true
+hybrid: true
+
+job_types:
+  full_time: true
+  part_time: false
+  contract: false
+  internship: false
+
+experience_level:
+  junior: true
+  mid_level: true
+  senior: true
+  lead: true
+
+date:
+  24_hours: false
+  week: true
+  month: false
+
+location_blacklist: []
+company_blacklist: []
+title_blacklist: []
+
+keywords_whitelist: []

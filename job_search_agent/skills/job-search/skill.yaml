@@ -1,0 +1,43 @@
+name: job_search
+description: Automated job search and application functionality
+version: 1.0.0
+category: job_automation
+
+# Job Search Skill Configuration
+parameters:
+  positions:
+    type: list
+    description: List of job positions to search for
+    default: ["Software Engineer"]
+  
+  locations:
+    type: list  
+    description: List of locations to search in
+    default: ["Remote", "San Francisco"]
+
+# Supported job portals
+portals:
+  - lever
+  - linkedin
+  - indeed
+  - glassdoor
+
+# Application modes
+modes:
+  - collect: Collect job data without applying
+  - apply: Apply to jobs automatically
+  - hybrid: Collect data and selectively apply
+
+# Required configuration files
+config_files:
+  - work_preferences.yaml
+  - plain_text_resume.yaml
+  - secrets.yaml
+
+dependencies:
+  - selenium
+  - undetected_chromedriver
+  - langchain
+  - openai
+  - pyyaml
+  - pydantic

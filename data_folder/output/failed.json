@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Software Engineer Position 1",
+    "company": "Example Company",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/example-company/software-engineer",
+    "status": "failed",
+    "message": "JobApplication.__init__() got an unexpected keyword argument 'status'",
+    "timestamp": "2026-03-17T15:54:24.442171"
+  },
+  {
+    "title": "Software Engineer Position 2",
+    "company": "Tech Corp",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/tech-corp/python-developer",
+    "status": "failed",
+    "message": "JobApplication.__init__() got an unexpected keyword argument 'status'",
+    "timestamp": "2026-03-17T15:54:24.444931"
+  },
+  {
+    "title": "Software Engineer Position 3",
+    "company": "Startup Hub",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/startup-hub/data-scientist",
+    "status": "failed",
+    "message": "JobApplication.__init__() got an unexpected keyword argument 'status'",
+    "timestamp": "2026-03-17T15:54:24.463061"
+  },
+  {
+    "title": "Software Engineer Position 4",
+    "company": "Enterprise Co",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/enterprise-co/full-stack",
+    "status": "failed",
+    "message": "JobApplication.__init__() got an unexpected keyword argument 'status'",
+    "timestamp": "2026-03-17T15:54:24.478272"
+  },
+  {
+    "title": "Software Engineer Position 5",
+    "company": "Innovation Labs",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/innovation-labs/backend-engineer",
+    "status": "failed",
+    "message": "JobApplication.__init__() got an unexpected keyword argument 'status'",
+    "timestamp": "2026-03-17T15:54:24.493803"
+  }
+]

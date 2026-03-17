@@ -1,0 +1,362 @@
+[
+  {
+    "title": "Software Engineer Position 1",
+    "company": "Example Company",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/example-company/software-engineer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:57:20.151555"
+  },
+  {
+    "title": "Software Engineer Position 2",
+    "company": "Tech Corp",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/tech-corp/python-developer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:57:20.153197"
+  },
+  {
+    "title": "Software Engineer Position 3",
+    "company": "Startup Hub",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/startup-hub/data-scientist",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:57:20.188249"
+  },
+  {
+    "title": "Software Engineer Position 4",
+    "company": "Enterprise Co",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/enterprise-co/full-stack",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:57:20.206925"
+  },
+  {
+    "title": "Software Engineer Position 5",
+    "company": "Innovation Labs",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/innovation-labs/backend-engineer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:57:20.221947"
+  },
+  {
+    "title": "Software Engineer Position 1",
+    "company": "Example Company",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/example-company/software-engineer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:59:54.164671"
+  },
+  {
+    "title": "Software Engineer Position 2",
+    "company": "Tech Corp",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/tech-corp/python-developer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:59:54.168331"
+  },
+  {
+    "title": "Software Engineer Position 3",
+    "company": "Startup Hub",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/startup-hub/data-scientist",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:59:54.192303"
+  },
+  {
+    "title": "Software Engineer Position 4",
+    "company": "Enterprise Co",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/enterprise-co/full-stack",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:59:54.208788"
+  },
+  {
+    "title": "Software Engineer Position 5",
+    "company": "Innovation Labs",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/innovation-labs/backend-engineer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T15:59:54.224036"
+  },
+  {
+    "title": "Analyst at Netflix",
+    "company": "Netflix",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/netflix/analyst",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:06:36.433433"
+  },
+  {
+    "title": "Data Scientist at Airbnb",
+    "company": "Airbnb",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/airbnb/data-scientist",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:06:36.435759"
+  },
+  {
+    "title": "Analyst at Salesforce",
+    "company": "Salesforce",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/salesforce/analyst",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:06:36.456626"
+  },
+  {
+    "title": "Data Scientist at Intel",
+    "company": "Intel",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/intel/data-scientist",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:06:36.472541"
+  },
+  {
+    "title": "Product Manager at Salesforce",
+    "company": "Salesforce",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/salesforce/product-manager",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:06:36.487671"
+  },
+  {
+    "title": "Designer at Apple",
+    "company": "Apple",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/apple/designer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:14:22.600628"
+  },
+  {
+    "title": "Product Manager at IBM",
+    "company": "Ibm",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/ibm/product-manager",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:14:22.604323"
+  },
+  {
+    "title": "Data Scientist at Microsoft",
+    "company": "Microsoft",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/microsoft/data-scientist",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:14:22.632880"
+  },
+  {
+    "title": "Product Manager at Amazon",
+    "company": "Amazon",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/amazon/product-manager",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:14:22.656272"
+  },
+  {
+    "title": "Software Engineer at Netflix",
+    "company": "Netflix",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/netflix/software-engineer",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:14:22.674115"
+  },
+  {
+    "title": "Blockchain Engineer at Gemini",
+    "company": "Unknown Company",
+    "location": "&location=Bangalore",
+    "link": "https://gemini.com/careers",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:20:15.218241"
+  },
+  {
+    "title": "Blockchain Engineer at Kraken",
+    "company": "Unknown Company",
+    "location": "&location=Bangalore",
+    "link": "https://kraken.com/careers",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:20:15.222099"
+  },
+  {
+    "title": "Blockchain Engineer at Kraken",
+    "company": "Unknown Company",
+    "location": "&location=Bangalore",
+    "link": "https://kraken.com/careers",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:20:15.254909"
+  },
+  {
+    "title": "Blockchain Engineer at OpenZeppelin",
+    "company": "Unknown Company",
+    "location": "&location=Bangalore",
+    "link": "https://openzeppelin.com/careers",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:20:15.269337"
+  },
+  {
+    "title": "Blockchain Engineer at Coinbase",
+    "company": "Unknown Company",
+    "location": "&location=Bangalore",
+    "link": "https://coinbase.com/careers",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:20:15.286629"
+  },
+  {
+    "title": "[Python Developer]",
+    "company": "Companyname",
+    "location": "&location=Bangalore",
+    "link": "[https://jobs.lever.co/companyname/apply/123456](https://jobs.lever.co/companyname/apply/123456)",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:23:27.061926"
+  },
+  {
+    "title": "[Senior Python Developer]",
+    "company": "Techsolutions",
+    "location": "&location=Bangalore",
+    "link": "[https://jobs.lever.co/techsolutions/apply/789012](https://jobs.lever.co/techsolutions/apply/789012)",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:23:27.065696"
+  },
+  {
+    "title": "[Python Backend Developer]",
+    "company": "Innovatech",
+    "location": "&location=Bangalore",
+    "link": "[https://jobs.lever.co/innovatech/apply/345678](https://jobs.lever.co/innovatech/apply/345678)",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:23:27.098918"
+  },
+  {
+    "title": "[Junior Python Developer]",
+    "company": "Nextgensoftware",
+    "location": "&location=Bangalore",
+    "link": "[https://jobs.lever.co/nextgensoftware/apply/901234](https://jobs.lever.co/nextgensoftware/apply/901234)",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:23:27.118486"
+  },
+  {
+    "title": "[Python Full Stack Developer]",
+    "company": "Digitaldynamics",
+    "location": "&location=Bangalore",
+    "link": "[https://jobs.lever.co/digitaldynamics/apply/567890](https://jobs.lever.co/digitaldynamics/apply/567890)",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:23:27.137869"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Razorpay",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/razorpay/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:26:32.780795"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Swiggy",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/swiggy/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:26:32.783029"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Atherenergy",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/atherenergy/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:26:32.813415"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Dunzo",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/dunzo/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:26:32.831719"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Flipkart",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/flipkart/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:26:32.848099"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Razorpay",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/razorpay/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:29:28.588658"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Swiggy",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/swiggy/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:29:28.598704"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Atherenergy",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/atherenergy/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:29:28.632910"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Dunzo",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/dunzo/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:29:28.650581"
+  },
+  {
+    "title": "Python Developer",
+    "company": "Flipkart",
+    "location": "&location=Bangalore",
+    "link": "https://jobs.lever.co/flipkart/apply",
+    "status": "skipped",
+    "message": "Job not suitable",
+    "timestamp": "2026-03-17T16:29:28.668091"
+  }
+]

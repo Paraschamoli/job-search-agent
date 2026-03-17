@@ -1,0 +1,38 @@
+personal_info:
+  name: "John Doe"
+  email: "john.doe@example.com"
+  phone: "+1-555-0123"
+  linkedin: "https://linkedin.com/in/johndoe"
+  github: "https://github.com/johndoe"
+
+summary: "Experienced software engineer with expertise in Python, data science, and web development."
+
+experience:
+  - title: "Senior Software Engineer"
+    company: "Tech Company"
+    duration: "2020 - Present"
+    description: "Developed scalable web applications and data pipelines."
+
+education:
+  - degree: "Bachelor of Science in Computer Science"
+    institution: "University Name"
+    year: "2018"
+
+skills:
+  - "Python"
+  - "JavaScript"
+  - "React"
+  - "Data Science"
+  - "Machine Learning"
+  - "SQL"
+  - "Docker"
+  - "AWS"
+
+projects:
+  - name: "Job Search Automation"
+    description: "Built automated job search and application system."
+    technologies: ["Python", "Selenium", "AI"]
+
+certifications:
+  - "AWS Certified Developer"
+  - "Google Cloud Professional"
